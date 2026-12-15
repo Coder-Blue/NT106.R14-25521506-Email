@@ -1,6 +1,6 @@
 ﻿namespace NT106.R14_25521506_Email
 {
-    partial class Form1
+    partial class GuiEmailForm
     {
         private System.ComponentModel.IContainer components = null;
 
@@ -195,7 +195,7 @@
             lblTrangThai.TabIndex = 15;
             lblTrangThai.Text = "Chưa gửi.";
             // 
-            // Form1
+            // GuiEmailForm
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
@@ -216,7 +216,7 @@
             Controls.Add(txtNguoiGui);
             Controls.Add(lblNguoiGui);
             Controls.Add(lblTieuDe);
-            Name = "Form1";
+            Name = "GuiEmailForm";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "NT106.R14 - Gửi Email";
             ResumeLayout(false);
